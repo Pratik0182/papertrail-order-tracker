@@ -279,8 +279,8 @@ export function OpsConsole({ orders, heldOrders, counts }: OpsConsoleProps) {
                 type="search"
                 value={query}
                 onChange={(e) => setQuery(e.target.value)}
-                placeholder="Search reference or name..."
-                className="w-full rounded-md border border-slate-300 bg-white py-1.5 pr-3 pl-8 text-sm text-slate-900 placeholder:text-slate-400 focus-visible:border-[var(--cobalt)] focus-visible:outline-2 focus-visible:outline-offset-0 focus-visible:outline-blue-100 sm:w-56"
+                placeholder="Search ref or name..."
+                className="w-full rounded-md border border-slate-300 bg-white py-1.5 pr-3 pl-8 text-sm text-slate-900 placeholder:text-slate-400 focus-visible:border-[var(--cobalt)] focus-visible:outline-2 focus-visible:outline-offset-0 focus-visible:outline-blue-100 sm:w-60"
               />
             </div>
 
@@ -449,7 +449,7 @@ export function OpsConsole({ orders, heldOrders, counts }: OpsConsoleProps) {
                             </span>
                           </td>
                         ) : null}
-                        <td className="py-3.5 px-4">
+                        <td className="whitespace-nowrap py-3.5 px-4">
                           <Link
                             href={`/orders/${order.reference}`}
                             className="font-mono text-sm font-medium text-[var(--cobalt)] hover:underline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--cobalt)]"
@@ -488,7 +488,7 @@ export function OpsConsole({ orders, heldOrders, counts }: OpsConsoleProps) {
                             </div>
                           ) : null}
                         </td>
-                        <td className="py-3.5 px-4">
+                        <td className="whitespace-nowrap py-3.5 px-4">
                           <StagePill stage={order.stageCode} />
                           {order.isOnHold && order.heldFromLabel ? (
                             <p className="mt-1 text-xs text-slate-500">
@@ -500,7 +500,7 @@ export function OpsConsole({ orders, heldOrders, counts }: OpsConsoleProps) {
                             </p>
                           )}
                         </td>
-                        <td className="py-3.5 px-4">
+                        <td className="whitespace-nowrap py-3.5 px-4">
                           <p className="font-mono text-xs font-medium tabular-nums text-slate-900">
                             {formatShortDate(order.slaDueDate)}
                           </p>
@@ -521,7 +521,7 @@ export function OpsConsole({ orders, heldOrders, counts }: OpsConsoleProps) {
                             </p>
                           ) : null}
                         </td>
-                        <td className="py-3.5 px-4">
+                        <td className="whitespace-nowrap py-3.5 px-4">
                           <HealthBadge health={order.health} isOnHold={order.isOnHold} />
                         </td>
                         <td className="py-3.5 pl-4 pr-4 text-right">

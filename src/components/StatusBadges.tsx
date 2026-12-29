@@ -17,7 +17,7 @@ export function HealthBadge({
 }) {
   if (health === "LATE") {
     return (
-      <span className="inline-flex items-center gap-1 rounded-full border border-red-200 bg-red-50 px-2.5 py-0.5 text-xs font-semibold text-red-700">
+      <span className="inline-flex items-center gap-1 whitespace-nowrap rounded-full border border-red-200 bg-red-50 px-2.5 py-0.5 text-xs font-semibold text-red-700">
         <AlertCircle className="h-3.5 w-3.5" aria-hidden="true" />
         {HEALTH_LABELS.LATE}
       </span>
@@ -25,7 +25,7 @@ export function HealthBadge({
   }
   if (health === "AT_RISK") {
     return (
-      <span className="inline-flex items-center gap-1 rounded-full border border-amber-200 bg-amber-50 px-2.5 py-0.5 text-xs font-semibold text-amber-800">
+      <span className="inline-flex items-center gap-1 whitespace-nowrap rounded-full border border-amber-200 bg-amber-50 px-2.5 py-0.5 text-xs font-semibold text-amber-800">
         <Clock className="h-3.5 w-3.5" aria-hidden="true" />
         {HEALTH_LABELS.AT_RISK}
       </span>
@@ -72,7 +72,7 @@ export function StagePill({ stage }: { stage: OrderStage }) {
     );
   }
   return (
-    <span className="inline-flex items-center rounded border border-slate-200 bg-slate-50 px-2 py-0.5 text-xs font-medium text-slate-800">
+    <span className="inline-flex items-center whitespace-nowrap rounded border border-slate-200 bg-slate-50 px-2 py-0.5 text-xs font-medium text-slate-800">
       {STAGE_LABELS[stage]}
     </span>
   );
