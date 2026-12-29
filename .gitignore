@@ -22,6 +22,9 @@ prisma/*.db-journal
 prisma/*.db-shm
 prisma/*.db-wal
 
+# Local demo video build artifacts
+/demo-video/
+
 # Misc
 .DS_Store
 *.pem
