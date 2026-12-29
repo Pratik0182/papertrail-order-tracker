@@ -1,6 +1,8 @@
 # PaperTrail — Order Tracker
 
-An operations triage console and plain-language customer status portal for tracking official international document orders (`POLICE_CERT`, `APOSTILLE`, `FINGERPRINT`), built with **TypeScript, Next.js (App Router), Prisma ORM (SQLite), Zod, Tailwind CSS, and Vitest**.
+![CI](https://github.com/Pratik0182/papertrail-order-tracker/actions/workflows/ci.yml/badge.svg)
+
+An operations triage console and plain-language customer status portal for tracking official international document orders (`POLICE_CERT`, `APOSTILLE`, `FINGERPRINT`), built with **TypeScript, Next.js (App Router), Prisma ORM (SQLite locally / PostgreSQL in production), Zod, Tailwind CSS, and Vitest**.
 
 Simulated "today" is **Monday, 11 January 2027** (`2027-01-11`), configured in one place in [`src/lib/config.ts`](src/lib/config.ts) (overridable via `APP_TODAY` in `.env`).
 
