@@ -41,13 +41,13 @@ npm run dev
 
 ## Part 2 — "9 am: Which 10 of 40 Open Orders?"
 
-The **9 am Top 10** view ranks actionable open orders—excluding `DELIVERED` and `ON_HOLD`—so the lead gets 10 moves she can actually make right now, while a separate badge flags held orders (including `PT-1009`, which is missing a hold reason) so nothing goes invisible.
+The **9 am Top 10** view ranks actionable open orders—excluding `DELIVERED` and `ON_HOLD`—so the lead gets 10 moves she can actually make now. A separate notice flags held orders (including `PT-1009`, missing a hold reason) so nothing disappears.
 
-Each order gets a transparent, deterministic score: SLA lateness dominates (`+60` plus `+8` per overdue working day, capped at `+32`), followed by due today (`+50`) and at-risk orders (`+35` or `+25`). If a customer's `neededBy` date is earlier than the internal SLA target, it earns `+20` to `+40` depending on urgency. Orders stalled for more than two working days in their current stage gain up to `+12`. Ties break by earliest effective due date, earliest `stageSince`, and reference. Every row shows plain reason chips so the lead can judge the ranking immediately.
+Each order gets a deterministic score: SLA lateness leads (`+60`, plus `+8` per overdue working day, capped at `+32`), followed by due today (`+50`) and at-risk orders (`+35`/`+25`). Earlier customer `neededBy` dates add `+20` to `+40`. Orders stalled over two working days in one stage gain up to `+12`. Ties break by earliest effective due date, `stageSince`, and reference. Reason chips explain every rank.
 
-**Where it picks badly:** It trusts unverified `neededBy` dates and ignores effort per stage. A customer entering an unrealistic deadline could jump ahead of a genuinely late order, and an `ISSUED` order that takes two minutes to dispatch might sit behind a slow agency chase.
+**Where it picks badly:** It trusts unverified `neededBy` dates and ignores effort per stage. An unrealistic customer deadline can jump ahead of a genuinely late order, while a quick two-minute `ISSUED` dispatch may sit behind a slow agency chase.
 
-**What I'd ask her first:** Are `neededBy` dates verified commitments or customer guesses, and do some services carry higher penalties or effort?
+**What I'd ask her first:** Are `neededBy` dates verified commitments or guesses, and do some services carry higher penalties or effort?
 
 ---
 
